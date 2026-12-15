@@ -26,4 +26,4 @@ npm run build   # writes the static site to out/
 npm run preview # serve out/ locally
 ```
 
-The site is deployed to GitHub Pages automatically on every push to `main` (see `.github/workflows/deploy.yml`). The base path defaults to `/climbing-pyramid` (the repository name); override it with the `NEXT_PUBLIC_BASE_PATH` environment variable at build time if you host somewhere else.
+The site is deployed to GitHub Pages automatically on every push to `main` (see `.github/workflows/deploy.yml`). In the repository settings under **Pages**, set the source to "GitHub Actions". The base path defaults to `/climbing-pyramid` (the repository name); override it with the `NEXT_PUBLIC_BASE_PATH` environment variable at build time if you host somewhere else.
